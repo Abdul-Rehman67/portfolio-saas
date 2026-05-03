@@ -1,0 +1,59 @@
+<div class="sc-wrap">
+  <header class="sc-hero">
+    {{#if hero.heroImage}}
+    <div class="sc-hero-bg" style="background-image:url({{hero.heroImage}})"></div>
+    {{/if}}
+    <div class="sc-hero-inner">
+      <h1>{{hero.companyName}}</h1>
+      <p class="sc-tagline">{{hero.tagline}}</p>
+      {{#if hero.ctaUrl}}
+      <a class="sc-cta" href="{{hero.ctaUrl}}">{{hero.ctaLabel}}</a>
+      {{/if}}
+    </div>
+  </header>
+
+  <section class="sc-section" id="services">
+    <h2>Services</h2>
+    <div class="sc-services">
+      {{#each services.items}}
+      <article class="sc-svc">
+        <h3>{{title}}</h3>
+        <p>{{description}}</p>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+
+  <section class="sc-section sc-about" id="about">
+    <h2>About</h2>
+    <p class="sc-story">{{about.story}}</p>
+    {{#if about.founded}}<p class="sc-founded">Founded {{about.founded}}</p>{{/if}}
+  </section>
+
+  <section class="sc-section" id="team">
+    <h2>Team</h2>
+    <div class="sc-team">
+      {{#each team.members}}
+      <article class="sc-person">
+        {{#if photo}}
+        <img src="{{photo}}" alt="{{name}}" class="sc-avatar" />
+        {{/if}}
+        <h3>{{name}}</h3>
+        <p class="sc-role">{{role}}</p>
+        <p class="sc-bio">{{bio}}</p>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+
+  <footer class="sc-footer" id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:{{contact.email}}">{{contact.email}}</a></p>
+    <p class="sc-addr">{{contact.address}}</p>
+    <div class="sc-social">
+      {{#if contact.twitter}}<a href="{{contact.twitter}}" target="_blank" rel="noopener">X</a>{{/if}}
+      {{#if contact.linkedin}}<a href="{{contact.linkedin}}" target="_blank" rel="noopener">LinkedIn</a>{{/if}}
+    </div>
+    <p class="sc-copy">&copy; {{year}} {{hero.companyName}}</p>
+  </footer>
+</div>

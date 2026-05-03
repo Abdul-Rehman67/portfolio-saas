@@ -1,0 +1,122 @@
+{
+  "id": "minimal-portfolio",
+  "name": "Minimal Portfolio",
+  "siteType": "portfolio",
+  "sections": [
+    {
+      "id": "hero",
+      "title": "Hero",
+      "fields": [
+        {
+          "id": "name",
+          "label": "Your name",
+          "type": "text",
+          "placeholder": "Alex Developer",
+          "ai_hint": "professional_name"
+        },
+        {
+          "id": "headline",
+          "label": "Headline",
+          "type": "text",
+          "placeholder": "Full-stack engineer",
+          "ai_hint": "one_line_role"
+        },
+        {
+          "id": "photo",
+          "label": "Photo URL",
+          "type": "image",
+          "placeholder": "https://..."
+        },
+        {
+          "id": "ctaLabel",
+          "label": "Primary button",
+          "type": "text",
+          "placeholder": "Contact me"
+        },
+        {
+          "id": "ctaUrl",
+          "label": "Button link",
+          "type": "url",
+          "placeholder": "mailto:hello@you.com"
+        },
+        {
+          "id": "github",
+          "label": "GitHub URL",
+          "type": "url"
+        },
+        {
+          "id": "linkedin",
+          "label": "LinkedIn URL",
+          "type": "url"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "fields": [
+        {
+          "id": "bio",
+          "label": "Bio",
+          "type": "textarea",
+          "placeholder": "Tell visitors your story…",
+          "ai_hint": "short_professional_bio"
+        },
+        {
+          "id": "values",
+          "label": "Values (comma-separated)",
+          "type": "tags",
+          "placeholder": "Craft, Speed, Kindness"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "fields": [
+        {
+          "id": "tags",
+          "label": "Skills (comma-separated)",
+          "type": "tags",
+          "placeholder": "TypeScript, React, Node.js"
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "fields": [
+        {
+          "id": "items",
+          "label": "Projects",
+          "type": "repeatable",
+          "itemFields": [
+            { "id": "title", "label": "Title", "type": "text" },
+            { "id": "description", "label": "Description", "type": "textarea", "ai_hint": "project_blurb" },
+            { "id": "image", "label": "Screenshot URL", "type": "image" },
+            { "id": "liveUrl", "label": "Live URL", "type": "url" },
+            { "id": "repoUrl", "label": "Repository URL", "type": "url" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "fields": [
+        {
+          "id": "email",
+          "label": "Public email",
+          "type": "text",
+          "placeholder": "hello@you.com"
+        },
+        {
+          "id": "location",
+          "label": "Location",
+          "type": "text",
+          "placeholder": "Karachi, PK"
+        }
+      ]
+    }
+  ]
+}

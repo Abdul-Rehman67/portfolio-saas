@@ -1,0 +1,69 @@
+<div class="sf-wrap">
+  <header class="sf-hero">
+    {{#if hero.photo}}
+    <img class="sf-hero-photo" src="{{hero.photo}}" alt="" width="120" height="120" />
+    {{/if}}
+    <div class="sf-hero-text">
+      <h1>{{hero.name}}</h1>
+      <p class="sf-tagline">{{hero.headline}}</p>
+      <div class="sf-actions">
+        {{#if hero.ctaUrl}}
+        <a class="sf-btn sf-btn-primary" href="{{hero.ctaUrl}}">{{hero.ctaLabel}}</a>
+        {{/if}}
+        {{#if hero.github}}
+        <a class="sf-btn sf-btn-ghost" href="{{hero.github}}" target="_blank" rel="noopener">GitHub</a>
+        {{/if}}
+        {{#if hero.linkedin}}
+        <a class="sf-btn sf-btn-ghost" href="{{hero.linkedin}}" target="_blank" rel="noopener">LinkedIn</a>
+        {{/if}}
+      </div>
+    </div>
+  </header>
+
+  <section class="sf-section" id="about">
+    <h2>About</h2>
+    <p class="sf-bio">{{about.bio}}</p>
+    {{#if about.values}}
+    <ul class="sf-pills">
+      {{#each (splitList about.values)}}
+      <li>{{this}}</li>
+      {{/each}}
+    </ul>
+    {{/if}}
+  </section>
+
+  <section class="sf-section" id="skills">
+    <h2>Skills</h2>
+    <ul class="sf-pills">
+      {{#each (splitList skills.tags)}}
+      <li>{{this}}</li>
+      {{/each}}
+    </ul>
+  </section>
+
+  <section class="sf-section" id="projects">
+    <h2>Projects</h2>
+    <div class="sf-grid">
+      {{#each projects.items}}
+      <article class="sf-card">
+        {{#if image}}
+        <img src="{{image}}" alt="{{title}}" class="sf-card-img" />
+        {{/if}}
+        <h3>{{title}}</h3>
+        <p>{{description}}</p>
+        <div class="sf-card-links">
+          {{#if liveUrl}}<a href="{{liveUrl}}" target="_blank" rel="noopener">Live</a>{{/if}}
+          {{#if repoUrl}}<a href="{{repoUrl}}" target="_blank" rel="noopener">Code</a>{{/if}}
+        </div>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+
+  <footer class="sf-footer" id="contact">
+    <h2>Contact</h2>
+    <p>{{contact.email}}</p>
+    {{#if contact.location}}<p>{{contact.location}}</p>{{/if}}
+    <p class="sf-copy">&copy; {{year}} {{hero.name}}</p>
+  </footer>
+</div>

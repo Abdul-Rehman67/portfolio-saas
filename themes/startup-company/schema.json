@@ -1,0 +1,101 @@
+{
+  "id": "startup-company",
+  "name": "Startup",
+  "siteType": "company",
+  "sections": [
+    {
+      "id": "hero",
+      "title": "Hero",
+      "fields": [
+        {
+          "id": "companyName",
+          "label": "Company name",
+          "type": "text",
+          "ai_hint": "company_name"
+        },
+        {
+          "id": "tagline",
+          "label": "Tagline",
+          "type": "text",
+          "ai_hint": "company_tagline"
+        },
+        {
+          "id": "heroImage",
+          "label": "Hero image URL",
+          "type": "image"
+        },
+        {
+          "id": "ctaLabel",
+          "label": "Primary CTA label",
+          "type": "text",
+          "placeholder": "Book a demo"
+        },
+        {
+          "id": "ctaUrl",
+          "label": "CTA link",
+          "type": "url"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Services",
+      "fields": [
+        {
+          "id": "items",
+          "label": "Services",
+          "type": "repeatable",
+          "itemFields": [
+            { "id": "title", "label": "Title", "type": "text" },
+            { "id": "description", "label": "Description", "type": "textarea", "ai_hint": "service_description" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "fields": [
+        {
+          "id": "story",
+          "label": "Company story",
+          "type": "textarea",
+          "ai_hint": "company_story"
+        },
+        {
+          "id": "founded",
+          "label": "Founded year",
+          "type": "text",
+          "placeholder": "2024"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "fields": [
+        {
+          "id": "members",
+          "label": "Team members",
+          "type": "repeatable",
+          "itemFields": [
+            { "id": "name", "label": "Name", "type": "text" },
+            { "id": "role", "label": "Role", "type": "text" },
+            { "id": "photo", "label": "Photo URL", "type": "image" },
+            { "id": "bio", "label": "Bio", "type": "textarea" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "fields": [
+        { "id": "email", "label": "Email", "type": "text" },
+        { "id": "address", "label": "Address", "type": "textarea" },
+        { "id": "twitter", "label": "X / Twitter URL", "type": "url" },
+        { "id": "linkedin", "label": "LinkedIn URL", "type": "url" }
+      ]
+    }
+  ]
+}

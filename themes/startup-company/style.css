@@ -1,0 +1,138 @@
+.sc-wrap {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  color: #0c1222;
+  background: #fff;
+  min-height: 100vh;
+}
+.sc-hero {
+  position: relative;
+  padding: 4rem 1.25rem;
+  text-align: center;
+  overflow: hidden;
+}
+.sc-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.25;
+}
+.sc-hero-inner {
+  position: relative;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+.sc-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.5rem;
+}
+.sc-tagline {
+  font-size: 1.2rem;
+  color: #475569;
+  margin: 0 0 1.5rem;
+}
+.sc-cta {
+  display: inline-block;
+  background: #4f46e5;
+  color: #fff;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.sc-section {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+.sc-section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 1.25rem;
+}
+.sc-services {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+.sc-svc {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  background: #f8fafc;
+}
+.sc-svc h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+.sc-svc p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+.sc-about .sc-story {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: #334155;
+}
+.sc-founded {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+.sc-team {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+.sc-person {
+  text-align: center;
+}
+.sc-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+.sc-person h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+.sc-role {
+  color: #64748b;
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+.sc-bio {
+  font-size: 0.85rem;
+  color: #475569;
+  text-align: left;
+  white-space: pre-wrap;
+}
+.sc-footer {
+  border-top: 1px solid #e2e8f0;
+  padding: 2.5rem 1.25rem;
+  text-align: center;
+  color: #64748b;
+}
+.sc-footer a {
+  color: #4f46e5;
+}
+.sc-addr {
+  white-space: pre-wrap;
+  max-width: 28rem;
+  margin: 0.5rem auto;
+}
+.sc-social {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.sc-copy {
+  font-size: 0.8rem;
+  margin-top: 1.5rem;
+}
